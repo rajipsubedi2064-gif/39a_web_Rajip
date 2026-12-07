@@ -30,10 +30,10 @@ export default function Navbar() {
           ))}
         </nav>
         <div className="hidden items-center gap-3 md:flex">
-          <Button as={Link} to="/contact" variant="ghost">
+          <Button as={Link} to="/login">
             Log in
           </Button>
-          <Button as={Link} to="/how-it-works">
+          <Button as={Link} to="/register">
             Get started
           </Button>
         </div>
@@ -62,7 +62,7 @@ export default function Navbar() {
             <div className="mt-2 flex flex-col gap-2">
               <Button
                 as={Link}
-                to="/contact"
+                to="/login"
                 variant="outline"
                 onClick={() => setOpen(false)}
               >
@@ -70,7 +70,7 @@ export default function Navbar() {
               </Button>
               <Button
                 as={Link}
-                to="/how-it-works"
+                to="/register"
                 onClick={() => setOpen(false)}
               >
                 Get started
