@@ -31,3 +31,14 @@ export function validateRegister({ name, email, password, confirmPassword }) {
   }
   return errors;
 }
+
+export function validateStudent({ name, course }) {
+  const errors = {};
+  if (name.trim().length < 2) {
+    errors.name = "Name must be at least 2 characters";
+  }
+  if (course.trim().length < 2) {
+    errors.course = "Course must be at least 2 characters";
+  }
+  return errors;
+}

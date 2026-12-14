@@ -7,7 +7,7 @@ import {
   cookieOptions,
   clearCookieOptions,
 } from "../utils/token.js";
-import { createUser, findByEmail, findById } from "../models/userModel.js";
+import { createUser, findByEmail} from "../models/userModel.js";
 
 export async function register(req, res) {
   const error = validateRegister(req.body);
@@ -49,4 +49,13 @@ export async function login(req, res) {
       role: user.role,
     },
   });
+}
+
+export  function me(req, res) {
+  res.json({ user: req.user });
+}
+
+export function logout(req, res) {
+  res.clearCookie(COOKIE_NAME, clearCookieOptions);
+  res.json({ message: "Logged out successfully" });
 }
